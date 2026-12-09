@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-labelledby="title desc">
+<title id="title">Bank Management System — C++ Console Application</title>
+<desc id="desc">A navy and gold banner with a bank illustration and banking feature icons.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06152f"/><stop offset=".55" stop-color="#0b2d59"/><stop offset="1" stop-color="#041126"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe7a1"/><stop offset="1" stop-color="#d99a28"/></linearGradient>
+  <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d9e7f6"/><stop offset="1" stop-color="#7189a9"/></linearGradient>
+  <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#6ba4df" stroke-opacity=".09"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect width="1280" height="520" rx="26" fill="url(#bg)"/>
+<rect width="1280" height="520" rx="26" fill="url(#grid)"/>
+<circle cx="640" cy="140" r="170" fill="#1b5b9b" opacity=".22" filter="url(#glow)"/>
+<path d="M0 420Q300 350 640 430T1280 410V520H0Z" fill="#06152c" opacity=".65"/>
+<g transform="translate(470 32)">
+  <path d="M0 92L170 0 340 92Z" fill="url(#stone)" stroke="#f4d58c" stroke-width="3"/>
+  <path d="M20 91H320V111H20Z" fill="#8199b8"/>
+  <path d="M36 112H304V270H36Z" fill="#183b65" stroke="#b5c8df" stroke-width="3"/>
+  <g fill="url(#stone)" stroke="#f4d58c" stroke-width="2">
+    <path d="M55 115H82V260H55Z"/><path d="M112 115H139V260H112Z"/><path d="M201 115H228V260H201Z"/><path d="M258 115H285V260H258Z"/>
+  </g>
+  <path d="M145 180H195V270H145Z" fill="#d9a83e" stroke="#ffe6a4" stroke-width="3"/>
+  <path d="M170 180V270" stroke="#fff0c5" stroke-width="3"/>
+  <text x="170" y="88" text-anchor="middle" font-family="Arial,sans-serif" font-size="31" font-weight="700" letter-spacing="4" fill="#fff0bf">BANK</text>
+  <path d="M12 278H328" stroke="url(#gold)" stroke-width="8" stroke-linecap="round"/>
+</g>
+<g transform="translate(70 105)" fill="none" stroke="#d9a83e" stroke-width="5" opacity=".28"><path d="M0 62L105 0 210 62"/><path d="M18 70V175M72 70V175M126 70V175M180 70V175M0 185H210"/></g>
+<g transform="translate(1030 78)">
+  <path d="M72 0L145 42V126L72 168 0 126V42Z" fill="#1262a8" stroke="#72b9f5" stroke-width="3"/>
+  <text x="72" y="105" text-anchor="middle" font-family="Arial,sans-serif" font-size="60" font-weight="700" fill="#fff">C++</text>
+</g>
+<rect x="110" y="320" width="1060" height="84" rx="18" fill="#061a36" stroke="url(#gold)" stroke-width="3"/>
+<text x="640" y="374" text-anchor="middle" font-family="Arial,sans-serif" font-size="48" font-weight="800" letter-spacing="1.5" fill="#fff">BANK MANAGEMENT SYSTEM</text>
+<text x="640" y="439" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="7" fill="#f5d58b">C++ CONSOLE APPLICATION</text>
+<g font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#eaf2ff" text-anchor="middle">
+  <g transform="translate(95 472)"><circle cx="0" cy="-8" r="11" fill="url(#gold)"/><circle cx="25" cy="-8" r="11" fill="url(#gold)"/><text y="27">CLIENTS</text></g>
+  <g transform="translate(285 472)"><circle cx="0" cy="-8" r="11" fill="url(#gold)"/><path d="M-15 12Q0 -8 15 12" fill="none" stroke="#e4b54f" stroke-width="5"/><text y="27">USERS</text></g>
+  <g transform="translate(470 472)"><circle cx="0" cy="-9" r="13" fill="none" stroke="url(#gold)" stroke-width="5"/><path d="M-7 -9H7M0 -16V-2" stroke="#ffe6a4" stroke-width="3"/><text y="27">TRANSACTIONS</text></g>
+  <g transform="translate(665 472)"><path d="M-23 -10H18L8 -21M23 5H-18L-8 16" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text y="27">TRANSFERS</text></g>
+  <g transform="translate(850 472)"><circle cx="-8" cy="-8" r="17" fill="none" stroke="url(#gold)" stroke-width="4"/><text x="-8" y="-2" font-size="18" fill="#ffe6a4">$</text><text y="27">CURRENCY</text></g>
+  <g transform="translate(1050 472)"><path d="M-15 -20H15V10H-15Z M-9 -12H9M-9 -4H9" fill="none" stroke="url(#gold)" stroke-width="4"/><text y="27">LOGS &amp; REPORTS</text></g>
+</g>
+</svg>
